@@ -6,4 +6,5 @@ Pliki strony:
 - skrypt.js (kalendarz prac otwiera się na bieżącym miesiącu)
 - folder zdjecia
 - folder czcionka
+- robots.txt i sitemap.xml (dla Google)
 - CNAME (domena zadbane24.pl — nie usuwać)
