@@ -1,13 +1,9 @@
-# Zadbane — mapa do 40 km
+# Zadbane — strona zadbane24.pl
 
-Zmiany:
-- mapa została oddalona, aby pokazywać szerszy obszar,
-- dodano wizualne oznaczenie promienia około 40 km,
-- sekcja informuje o dojeździe do 40 km od Olsztynka,
-- poprawiono widok mapy na telefonie.
-
-Do repozytorium skopiuj:
+Pliki strony:
 - index.html
-- style.css
-- script.js
-- folder assets
+- styl.css
+- skrypt.js (kalendarz prac otwiera się na bieżącym miesiącu)
+- folder zdjecia
+- folder czcionka
+- CNAME (domena zadbane24.pl — nie usuwać)
